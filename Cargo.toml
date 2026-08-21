@@ -1,0 +1,9 @@
+[package]
+name = "tmpf-helper"
+version = "0.1.0"
+edition = "2021"
+authors = ["Hannah Bennett"]
+description = "Create temp files with exclusive lock markers and optional command execution."
+license = "MIT"
+
+[dependencies]
